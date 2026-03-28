@@ -99,8 +99,9 @@ const Multimedia: React.FC = () => {
                     </ul>
                   </div>
               </div>
-              <div className="pt-16 mt-16 border-t border-white/5 text-center text-primary text-sm">
-                  © {new Date().getFullYear()} ML Master Learning Portal. All rights reserved.
+              <div className="pt-8 mt-16 border-t border-white/5 text-center text-primary text-sm flex flex-col gap-2">
+                  <p>© {new Date().getFullYear()} ML Master Learning Portal. All rights reserved.</p>
+                  <p className="text-blue-400">Created by <span className="font-semibold text-secondary">Shouri P Jalandar</span> under the guidance of <span className="font-semibold text-accent">Rashmi Jain</span></p>
               </div>
           </div>
       </footer>
